@@ -1,0 +1,11 @@
+{
+  "name": "google-maps-3d-tiles",
+  "version": "1.0.0",
+  "main": "google-maps-3d-tiles.js",
+  "scripts": {
+    "start": "node google-maps-3d-tiles.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
